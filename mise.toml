@@ -6,7 +6,7 @@
 go = "1.26.10"
 node = "22"
 # uv runs scripts/gen_holidays.py (public holiday data), which fetches its own Python.
-uv = "0.13.1"
+uv = "0.13.10"
 
 [tasks.frontend]
 description = "Build the Svelte frontend (npm ci, vite build)"
