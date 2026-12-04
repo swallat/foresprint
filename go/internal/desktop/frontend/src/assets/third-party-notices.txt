@@ -326,9 +326,9 @@ Apache License
 
 ---
 
-## svelte 5.57.2 (user interface runtime)
+## svelte 5.59.2 (user interface runtime)
 
-Copyright (c) 2016-2025 [Svelte Contributors](https://github.com/sveltejs/svelte/graphs/contributors)
+Copyright (c) 2016-2026 [Svelte Contributors](https://github.com/sveltejs/svelte/graphs/contributors)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -424,32 +424,6 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## al.essio.dev/pkg/shellescape v1.5.1
-
-The MIT License (MIT)
-
-Copyright (c) 2016 Alessio Treglia
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
----
-
 ## git.sr.ht/~jackmordaunt/go-toast/v2 v2.0.3
 
 This project is dual-licensed under the UNLICENSE or
@@ -542,11 +516,37 @@ SOFTWARE.
 
 ---
 
-## github.com/danieljoos/wincred v1.2.2
+## github.com/danieljoos/wincred v1.2.3
 
 The MIT License (MIT)
 
 Copyright (c) 2014 Daniel Joos
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## github.com/gabriel-vasile/mimetype v1.4.16
+
+MIT License
+
+Copyright (c) 2018 Gabriel Vasile
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -594,7 +594,7 @@ SOFTWARE.
 
 ---
 
-## github.com/godbus/dbus/v5 v5.1.0
+## github.com/godbus/dbus/v5 v5.2.2
 
 Copyright (c) 2013, Georg Reinke (<guelfey at gmail dot com>), Google
 All rights reserved.
@@ -996,7 +996,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## github.com/richardlehane/mscfb v1.0.4
+## github.com/richardlehane/mscfb v1.0.8
 
 Apache License
                            Version 2.0, January 2004
@@ -1202,7 +1202,7 @@ Apache License
 
 ---
 
-## github.com/richardlehane/msoleps v1.0.4
+## github.com/richardlehane/msoleps v1.0.6
 
 Apache License
                            Version 2.0, January 2004
@@ -1460,7 +1460,7 @@ SOFTWARE.
 
 ---
 
-## github.com/spf13/cobra v1.9.1
+## github.com/spf13/cobra v1.10.2
 
 Apache License
                            Version 2.0, January 2004
@@ -1639,7 +1639,7 @@ Apache License
 
 ---
 
-## github.com/spf13/pflag v1.0.6
+## github.com/spf13/pflag v1.0.9
 
 Copyright (c) 2012 Alex Ogier. All rights reserved.
 Copyright (c) 2012 The Go Authors. All rights reserved.
@@ -1672,7 +1672,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## github.com/tiendc/go-deepcopy v1.7.1
+## github.com/tiendc/go-deepcopy v1.7.2
 
 MIT License
 
@@ -1931,33 +1931,7 @@ SOFTWARE.
 
 ---
 
-## github.com/wailsapp/mimetype v1.4.1
-
-MIT License
-
-Copyright (c) 2018-2020 Gabriel Vasile
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
----
-
-## github.com/wailsapp/wails/v2 v2.12.0
+## github.com/wailsapp/wails/v2 v2.17.1
 
 MIT License
 
@@ -1983,11 +1957,11 @@ SOFTWARE.
 
 ---
 
-## github.com/xuri/efp v0.0.1
+## github.com/xuri/efp v0.0.2
 
 BSD 3-Clause License
 
-Copyright (c) 2017 - 2025 Ri Xu All rights reserved.
+Copyright (c) 2017 - 2026 Ri Xu All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -2016,11 +1990,11 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## github.com/xuri/excelize/v2 v2.10.0
+## github.com/xuri/excelize/v2 v2.11.1-0.20261003002531-6258dcebc4e2
 
 BSD 3-Clause License
 
-Copyright (c) 2016-2025 The excelize Authors.
+Copyright (c) 2016-2026 The excelize Authors.
 Copyright (c) 2011-2017 Geoffrey J. Teale
 All rights reserved.
 
@@ -2084,7 +2058,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## github.com/zalando/go-keyring v0.2.6
+## github.com/zalando/go-keyring v0.2.8
 
 The MIT License (MIT)
 
@@ -2110,7 +2084,7 @@ SOFTWARE.
 
 ---
 
-## golang.org/x/crypto v0.43.0
+## golang.org/x/crypto v0.59.0
 
 Copyright 2009 The Go Authors.
 
@@ -2142,7 +2116,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## golang.org/x/net v0.46.0
+## golang.org/x/net v0.62.0
 
 Copyright 2009 The Go Authors.
 
@@ -2174,7 +2148,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## golang.org/x/sys v0.37.0
+## golang.org/x/sys v0.50.0
 
 Copyright 2009 The Go Authors.
 
@@ -2206,7 +2180,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## golang.org/x/term v0.36.0
+## golang.org/x/term v0.48.0
 
 Copyright 2009 The Go Authors.
 
@@ -2238,7 +2212,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## golang.org/x/text v0.30.0
+## golang.org/x/text v0.44.0
 
 Copyright 2009 The Go Authors.
 
