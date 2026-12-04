@@ -19,15 +19,19 @@ function licenseOf(dir) {
 }
 
 const modules = new Map();
+const nested = new Map();
 for (const goos of ['linux', 'windows', 'darwin']) {
   const out = execFileSync(
     'go',
-    ['list', '-tags', 'desktop,production,webkit2_41', '-deps', '-f', '{{with .Module}}{{if not .Main}}{{.Path}}|{{.Version}}|{{.Dir}}{{end}}{{end}}', './cmd/foresprint'],
+    ['list', '-tags', 'desktop,production,webkit2_41', '-deps', '-f', '{{$d := .Dir}}{{with .Module}}{{if not .Main}}{{.Path}}|{{.Version}}|{{.Dir}}|{{$d}}{{end}}{{end}}', './cmd/foresprint'],
     { cwd: join(root, 'go'), env: { ...process.env, GOOS: goos, CGO_ENABLED: '1' }, encoding: 'utf8' },
   );
   for (const line of out.split('\n').filter(Boolean)) {
-    const [path, version, dir] = line.split('|');
+    const [path, version, dir, pkgDir] = line.split('|');
     modules.set(path, { version, dir });
+    // A module can vendor code under its own licence in a sub-directory (for example an internal copy
+    // of another library); that notice has to ship too.
+    if (pkgDir !== dir && existsSync(pkgDir) && licenseOf(pkgDir)) nested.set(pkgDir, { path, version, dir, pkgDir });
   }
 }
 
@@ -52,6 +56,12 @@ for (const [path, { version, dir }] of [...modules].sort(([a], [b]) => a.localeC
   const text = existsSync(dir) ? licenseOf(dir) : '';
   if (!text) throw new Error(`no licence file for ${path} ${version}`);
   section(`${path} ${version}`, text);
+}
+
+for (const { path, version, dir, pkgDir } of [...nested.values()].sort((a, b) => a.pkgDir.localeCompare(b.pkgDir))) {
+  const text = licenseOf(pkgDir);
+  if (text === licenseOf(dir)) continue;
+  section(`${path} ${version}, ${pkgDir.slice(dir.length + 1)}`, text);
 }
 
 const text = parts.join('');
