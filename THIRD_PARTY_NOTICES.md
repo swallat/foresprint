@@ -326,7 +326,7 @@ Apache License
 
 ---
 
-## svelte 5.59.2 (user interface runtime)
+## svelte 5.60.2 (user interface runtime)
 
 Copyright (c) 2016-2026 [Svelte Contributors](https://github.com/sveltejs/svelte/graphs/contributors)
 
@@ -2084,7 +2084,7 @@ SOFTWARE.
 
 ---
 
-## golang.org/x/crypto v0.59.0
+## golang.org/x/crypto v0.60.0
 
 Copyright 2009 The Go Authors.
 
@@ -2116,7 +2116,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## golang.org/x/net v0.62.0
+## golang.org/x/net v0.64.0
 
 Copyright 2009 The Go Authors.
 
