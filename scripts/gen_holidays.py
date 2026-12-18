@@ -132,7 +132,12 @@ def build() -> dict[str, object]:
         for alias in sorted(spellings):
             if alias in calendars or alias in supported[code]:
                 continue
-            encoded = encode_calendar(code, alias, names)
+            try:
+                encoded = encode_calendar(code, alias, names)
+            except NotImplementedError:
+                # A deprecated code that the library lists but no longer accepts (e.g. "UK" for
+                # the Isle of Man in holidays 0.111).
+                continue
             if encoded is None:
                 continue
             match = next((r for r, c in calendars.items() if c == encoded), None)
