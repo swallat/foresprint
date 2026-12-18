@@ -996,7 +996,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## github.com/richardlehane/mscfb v1.0.8
+## github.com/richardlehane/mscfb v1.0.9
 
 Apache License
                            Version 2.0, January 2004
@@ -1957,7 +1957,7 @@ SOFTWARE.
 
 ---
 
-## github.com/xuri/efp v0.0.2
+## github.com/xuri/efp v0.0.3-0.20260924042702-217b81952dec
 
 BSD 3-Clause License
 
@@ -1990,7 +1990,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## github.com/xuri/excelize/v2 v2.11.1-0.20261003002531-6258dcebc4e2
+## github.com/xuri/excelize/v2 v2.11.1
 
 BSD 3-Clause License
 
@@ -2058,7 +2058,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## github.com/zalando/go-keyring v0.2.8
+## github.com/zalando/go-keyring v0.2.9
 
 The MIT License (MIT)
 
@@ -2551,7 +2551,7 @@ Apache License
 
 ---
 
-## github.com/zalando/go-keyring v0.2.8, internal/shellescape
+## github.com/zalando/go-keyring v0.2.9, internal/shellescape
 
 The MIT License (MIT)
 
