@@ -996,7 +996,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## github.com/richardlehane/mscfb v1.0.8
+## github.com/richardlehane/mscfb v1.0.9
 
 Apache License
                            Version 2.0, January 2004
@@ -1931,7 +1931,7 @@ SOFTWARE.
 
 ---
 
-## github.com/wailsapp/wails/v2 v2.17.1
+## github.com/wailsapp/wails/v2 v2.17.2
 
 MIT License
 
@@ -1957,7 +1957,7 @@ SOFTWARE.
 
 ---
 
-## github.com/xuri/efp v0.0.2
+## github.com/xuri/efp v0.0.3-0.20260924042702-217b81952dec
 
 BSD 3-Clause License
 
@@ -1990,7 +1990,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## github.com/xuri/excelize/v2 v2.11.1-0.20261003002531-6258dcebc4e2
+## github.com/xuri/excelize/v2 v2.11.1
 
 BSD 3-Clause License
 
@@ -2319,7 +2319,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
 ---
 
-## github.com/wailsapp/wails/v2 v2.17.1, internal/frontend/desktop/windows/winc
+## github.com/wailsapp/wails/v2 v2.17.2, internal/frontend/desktop/windows/winc
 
 MIT License
 
@@ -2345,7 +2345,7 @@ SOFTWARE.
 
 ---
 
-## github.com/wailsapp/wails/v2 v2.17.1, internal/typescriptify
+## github.com/wailsapp/wails/v2 v2.17.2, internal/typescriptify
 
 Apache License
                            Version 2.0, January 2004
