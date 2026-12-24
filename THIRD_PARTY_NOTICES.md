@@ -1931,7 +1931,7 @@ SOFTWARE.
 
 ---
 
-## github.com/wailsapp/wails/v2 v2.17.2
+## github.com/wailsapp/wails/v2 v2.17.4
 
 MIT License
 
@@ -2319,7 +2319,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
 ---
 
-## github.com/wailsapp/wails/v2 v2.17.2, internal/frontend/desktop/windows/winc
+## github.com/wailsapp/wails/v2 v2.17.4, internal/frontend/desktop/windows/winc
 
 MIT License
 
@@ -2345,7 +2345,7 @@ SOFTWARE.
 
 ---
 
-## github.com/wailsapp/wails/v2 v2.17.2, internal/typescriptify
+## github.com/wailsapp/wails/v2 v2.17.4, internal/typescriptify
 
 Apache License
                            Version 2.0, January 2004
