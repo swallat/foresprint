@@ -2134,7 +2134,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## golang.org/x/sys v0.50.0
+## golang.org/x/sys v0.51.0
 
 Copyright 2009 The Go Authors.
 
@@ -2166,7 +2166,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## golang.org/x/term v0.48.0
+## golang.org/x/term v0.49.0
 
 Copyright 2009 The Go Authors.
 
