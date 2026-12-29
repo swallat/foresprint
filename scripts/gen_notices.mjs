@@ -43,8 +43,10 @@ const section = (title, text) => parts.push(`\n---\n\n## ${title}\n\n${text}\n`)
 section('Iosevka and Iosevka Aile (fonts)', readFileSync(join(front, 'src/assets/fonts/LICENSE-Iosevka.md'), 'utf8').trim());
 section('Material Symbols (icons), @material-symbols/svg-400', licenseOf(join(front, 'node_modules/@material-symbols/svg-400')));
 // The packages the frontend build bundles: Svelte and the runtime dependencies it brings along.
+// clsx is optional: Svelte 5.63 no longer depends on it (it ships its own implementation).
 for (const name of ['svelte', 'clsx', 'esm-env']) {
   const dir = join(front, 'node_modules', name);
+  if (name === 'clsx' && !existsSync(dir)) continue;
   const pkg = JSON.parse(readFileSync(join(dir, 'package.json'), 'utf8'));
   section(`${name} ${pkg.version} (user interface runtime)`, licenseOf(dir));
 }
